@@ -1,0 +1,251 @@
+/* sm */
+@media (min-width: 640px) {
+  .sm-100 {
+    width: 100%;
+  }
+  .sm-50 {
+    width: 50%;
+  }
+  .sm-33 {
+    width: 33.33%;
+  }
+  .sm-25 {
+    width: 25%;
+  }
+  nav {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+  }
+  header .profile-info {
+    margin-right: auto;
+  }
+  .profile-state {
+    position: absolute;
+    top: 50%;
+    right: 150px;
+    transform: translateY(-50%);
+  }
+  .user-info .name {
+    display: block;
+  }
+}
+/* md */
+@media (min-width: 768px) {
+  .md-100 {
+    width: 100%;
+  }
+  .md-50 {
+    width: 50%;
+  }
+  .md-33 {
+    width: 33.33%;
+  }
+  .md-25 {
+    width: 25%;
+  }
+  .account-details {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+  }
+  .account-details > div {
+    width: calc(33.33% - 30px);
+  }
+  .classification .card .total-budgit {
+    display: block;
+    position: relative;
+  }
+  .classification .card .total-budgit .price {
+    position: absolute;
+    bottom: -10px;
+    left: 0;
+  }
+  .contain {
+    display: grid;
+    grid-template-columns: repeat(15, 1fr);
+    align-content: stretch;
+
+    gap: 0px;
+    grid-template-areas:
+      " side head head head head head head head head head head head head head head"
+      "side acc-details acc-details acc-details acc-details acc-details acc-details acc-details acc-details acc-details acc-details acc-details acc-details acc-details acc-details"
+      "side activities activities activities activities activities activities activities income-invoice income-invoice income-invoice income-invoice income-invoice income-invoice income-invoice"
+      "side transactions transactions transactions transactions transactions transactions transactions transactions transactions transactions transactions transactions transactions transactions"
+      "side bills bills bills bills bills bills bills summary summary summary summary summary summary summary"
+      "side budgit budgit budgit budgit budgit budgit budgit payment payment payment payment payment payment payment";
+  }
+  .income-invoice .statistic {
+    padding: 66px 0;
+  }
+  .summary-item {
+    display: block;
+  }
+  .summary-item > h3 {
+    text-align: left;
+  }
+  h1 {
+    font-size: 36px;
+  }
+  h3{
+    font-weight: 500;
+  }
+   .side{
+    display: block;
+     position: fixed;
+    top: 0;
+    right: -1%;
+   }
+    .side .container{
+      width: 100%;
+      border-radius: 0px;
+      box-shadow: 0px 0px 3px -4px rgba(0,0,0,0,2);
+      margin: 0px;
+    
+    }
+  .side .links ul li a span,
+   .side .quick-ques ul li a span,
+   .procedure,
+   .side .logo .title{
+    display: none;
+  }
+  .side .logo i{
+    margin: auto;
+  }
+  .side .links {
+    margin: 20px 0;
+    padding-inline: 10px;
+  }
+  .side .links li,
+  .quick-ques li {
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 10px;
+    transition: 0.6s;
+  }
+  .links ul li.active {
+    background-color: #eff6ff;
+    border: 1px solid #e5f0ff;
+  }
+  .links ul li.active a{
+      color: #1447e6;
+  }
+  .links li:hover{
+    background-color: #EFF6FF;
+  }
+   .quick-ques li a i{
+    width: 40px;
+    height: 40px;
+    text-align: center;
+    line-height: 40px;
+    border-radius: 7px;
+  }
+  .quick-ques .send-money{
+    background-color: #DBE8FC;
+    color: #155DFC;
+  }
+  .quick-ques .add-money{
+    color: #00A63E;
+    background-color: #D5F3E1;
+  }
+  .quick-ques .pay{
+    background-color: #EFE0FC;
+    color:#9810FA ;
+  }
+  .investment{
+    color: #F54900;
+    background-color:#FCE5D5 ;
+  }
+  .links li a{
+    color: #4a5565;}
+}
+/* lg */
+@media (min-width: 1024px) {
+  .lg-100 {
+    width: 100%;
+  }
+  .lg-50 {
+    width: 50%;
+  }
+  .lg-33 {
+    width: 33.33%;
+  }
+  .lg-25 {
+    width: 25%;
+  }
+  .contain {
+    grid-template-areas:
+      " side side side head head head head head head head head head head head head"
+      "side side side acc-details acc-details acc-details acc-details acc-details acc-details acc-details acc-details acc-details acc-details acc-details acc-details"
+      "side side side activities activities activities activities  transactions transactions transactions transactions transactions transactions transactions transactions"
+      "side side side bills bills bills bills transactions transactions transactions transactions transactions transactions transactions transactions "
+      "side side side budgit budgit budgit budgit income-invoice income-invoice income-invoice income-invoice  payment payment payment payment "
+      "side side side budgit budgit budgit budgit summary summary summary summary payment payment payment payment";
+  }
+  .transactions table td {
+    padding: 23px;
+  }
+  .summary-item {
+    display: flex;
+  }
+
+  .side{
+    position: fixed;
+    top: 0;
+    right: 0;
+    display: block;
+    overflow: scroll;
+  }
+ .side .links ul li a span,
+   .side .quick-ques ul li a span,
+   .procedure,
+   .side .logo .title{
+    display:inline-block;
+  }
+   .links li a ,
+   .side .quick-ques li a{
+    color: #4a5565;
+  }
+  .quick-ques li a i{
+    margin-left: 8px;
+  }
+
+  .quick-ques li:hover span{
+    color: #000;
+  }
+  .quick-ques li:hover{
+    transform: translateX(5px);
+  }
+}
+
+/* xl */
+@media (min-width: 1280px) {
+  .xl-100 {
+    width: 100%;
+  }
+  .xl-50 {
+    width: 50%;
+  }
+  .xl-33 {
+    width: 33.33%;
+  }
+  .xl-25 {
+    width: 25%;
+  }
+}
+/* xxl */
+@media (min-width: 1536px) {
+  .xxl-100 {
+    width: 100%;
+  }
+  .xxl-50 {
+    width: 50%;
+  }
+  .xxl-33 {
+    width: 33.33%;
+  }
+  .xxl-25 {
+    width: 25%;
+  }
+}
